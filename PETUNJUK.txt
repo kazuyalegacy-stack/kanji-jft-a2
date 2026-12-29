@@ -1,0 +1,18 @@
+KANJI JFT A2 — PAKET PWA
+
+Isi folder:
+- index-v2.html: aplikasi utama (fitur asli dipertahankan)
+- manifest.json: identitas dan ikon aplikasi
+- sw.js: cache offline PWA
+- icons/: ikon 192 dan 512 piksel
+
+CARA MEMASANG:
+1. Unggah SEMUA isi folder ini ke satu folder di layanan hosting HTTPS. Jangan pisahkan file dan foldernya.
+2. Buka alamat HTTPS yang mengarah ke index-v2.html menggunakan Chrome Android.
+3. Buka menu Chrome (⋮), lalu pilih “Install app” atau “Tambahkan ke layar utama” jika tersedia.
+4. Setelah berhasil dipasang dan dibuka sekali saat online, service worker akan menyimpan file aplikasi agar bisa dibuka offline.
+
+CATATAN:
+- PWA tidak dapat mengaktifkan service worker dari file:// (dibuka langsung melalui File Manager).
+- Progres kuis tetap disimpan di localStorage browser/perangkat. Data progres tidak otomatis tersinkron ke perangkat lain.
+- Jika hosting sudah aktif dan ada pembaruan aplikasi, versi cache dapat diperbarui saat service worker mengambil versi baru.
